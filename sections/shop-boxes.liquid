@@ -1,0 +1,105 @@
+<section class="section section--roast" id="boxes" aria-labelledby="boxes-title">
+    <div class="wrap">
+      <div class="log-head">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="boxes-title">Never run out. <span class="accent">Never settle on just one.</span></h2>
+        </div>
+        <p>{{ section.settings.text_2 }}</p>
+      </div>
+      <ul class="boxes">
+        <li>
+          <article class="box box--mint" data-product="the-pair">
+            <img class="box__art" src="{{ 'img-products-the-pair.svg' | asset_url }}" alt="An open shipping box marked The Pair, with a bag of Kiambu AA and a bag of Foundry Blend standing in it" width="480" height="600" loading="lazy">
+            <div class="box__body">
+              <p class="box__tag">{{ section.settings.text_3 }}</p>
+              <h3 class="box__name">{{ section.settings.heading }}</h3>
+              <p>{{ section.settings.text_4 }}</p>
+              <ul class="ticks">
+                <li>A tasting card and the roast log with each bag</li>
+                <li>10% off any extra bag</li>
+              </ul>
+              <p class="box__price">$34 <span>a box</span></p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="box box--crema" data-product="the-bench">
+            <img class="box__art" src="{{ 'img-products-the-bench.svg' | asset_url }}" alt="A wooden bench marked The Bench, with three bags of coffee on top and three cupping bowls on the shelf below" width="480" height="600" loading="lazy">
+            <div class="box__body">
+              <p class="box__tag">{{ section.settings.text_5 }}</p>
+              <h3 class="box__name">{{ section.settings.heading_2 }}</h3>
+              <p>{{ section.settings.text_6 }}</p>
+              <ul class="ticks">
+                <li>A seat at our quarterly online cupping</li>
+                <li>15% off any extra bag</li>
+              </ul>
+              <p class="box__price">$48 <span>a box</span></p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Never run out. Never...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "By the box"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A box every week, every two weeks or every four, shipped free. Skip, swap or pause until Sunday night, and there is no phone call to cancel."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Two bags / $17 each"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "<a href=\"/collections/all\">The Pair</a>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Our subscription for a two-cup kitchen: two different coffees from the bench in every box, $17 a bag, shipped free. Skip, swap or pause any week."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Three bags / $16 each"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "<a href=\"/collections/all\">The Bench</a>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "The whole lineup by subscription: all three single origins in every box, $16 a bag, shipped free, with a micro-lot every quarter that never reaches the shop."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Never run out. Never...",
+      "category": "Shop coffee and subscriptions"
+    }
+  ]
+}
+{% endschema %}

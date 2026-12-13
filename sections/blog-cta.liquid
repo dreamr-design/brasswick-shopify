@@ -1,0 +1,60 @@
+<section class="cta" aria-labelledby="cta-title">
+    <div class="wrap cta__inner">
+      <h2 id="cta-title">{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      <div class="actions">
+        <a class="btn btn--light btn--lg" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+        <a class="btn btn--outline-light btn--lg" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Taste what we write...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Taste what we write about."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Every coffee in the journal is on the bench this month. Your first bag ships Tuesday."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Shop the bench"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Write to us"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Taste what we write...",
+      "category": "The Roast Log Journal"
+    }
+  ]
+}
+{% endschema %}

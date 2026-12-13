@@ -1,0 +1,88 @@
+<section class="section section--kraft" id="values" aria-labelledby="values-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 id="values-title">{{ section.settings.heading }}</h2>
+      </div>
+      <ol class="values">
+        <li><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_2 }}</p></li>
+        <li><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+        <li><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+        <li><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_5 }}</p></li>
+      </ol>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Four things we will...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How we work"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Four things we will not bend on."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Pay for the cup, not the commodity"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "We price each lot on how it tastes, agree the price before harvest, and publish it on the roast log."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Roast light, on purpose"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Light roasting shows where a coffee grew. We only go darker when the coffee asks for it, like the Foundry Blend."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Put the date on the bag"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Every label carries a roast date and a batch number. If it is older than four weeks, we will not sell it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Waste as little as we can"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Chaff goes to a Puyallup compost farm, burlap goes to gardeners, and our bags are home compostable."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Four things we will...",
+      "category": "About the roastery"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,83 @@
+<section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h1>{{ section.settings.heading }}</h1>
+        <p class="lead">{{ section.settings.text_2 }}</p>
+        <div class="actions">
+          <a class="btn btn--primary btn--lg" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+          <a class="btn btn--ghost btn--lg" href="{{ section.settings.button_2_url | default: '/collections/all#boxes' }}">{{ section.settings.button_2 | escape }}</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Roast day</dt><dd>Monday, 6 AM</dd></div>
+          <div><dt>By the bag</dt><dd>From $18</dd></div>
+          <div><dt>By the box</dt><dd>From $16 a bag</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero__art">
+        <img class="hero__bag hero__bag--back" src="{{ 'img-products-hambela-wamena.svg' | asset_url }}" alt="" width="480" height="600">
+        <img class="hero__bag hero__bag--front" src="{{ 'img-products-kiambu-aa.svg' | asset_url }}" alt="A kraft bag of Kiambu AA, its sky blue label drawn with Mount Kenya, green terraces and a string of blackcurrants, in front of a lilac bag of Hambela Wamena" width="480" height="600">
+        <div class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><defs><path id="stamp-ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#stamp-ring">ROASTED IN TACOMA / BATCH 0412 / </textPath></text></svg>
+          <span>21<small>Sep</small></span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Roasted Monday....",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Specialty roaster, Tacoma, Washington"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Roasted Monday. <em>Brewing</em> Saturday."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Brasswick is a small roaster in an old brass foundry on the Tacoma tideflats. We buy green coffee directly from twelve farms, roast it light and on purpose, and ship it to homes and cafés the next morning."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Shop the four coffees"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Start a subscription"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /collections/all#boxes"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Roasted Monday....",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

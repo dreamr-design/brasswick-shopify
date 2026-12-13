@@ -1,0 +1,238 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__about">
+      <a class="brand brand--footer" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(-35 20 20)"><ellipse cx="20" cy="20" rx="8" ry="11.5" fill="currentColor"/><path class="brand__crease" d="M20 8.8c-3.2 4-3.2 7.2 0 11.2s3.2 7.2 0 11.2" fill="none" stroke-width="2" stroke-linecap="round"/></g></svg>
+        <span class="brand__word">{{ section.settings.logo | escape }}<small>{{ section.settings.logo_2 | escape }}</small></span>
+      </a>
+      <p>{{ section.settings.text }}</p>
+    </div>
+    <div>
+      <h2 class="site-footer__title">{{ section.settings.heading }}</h2>
+      <ul><li><a href="{{ section.settings.link_url | default: '/collections/all' }}">{{ section.settings.link | escape }}</a></li><li><a href="{{ section.settings.link_2_url | default: '/collections/all#boxes' }}">{{ section.settings.link_2 | escape }}</a></li><li><a href="{{ section.settings.link_3_url | default: '/collections/all#brew' }}">{{ section.settings.link_3 | escape }}</a></li><li><a href="{{ section.settings.link_4_url | default: '/collections/all#faq' }}">{{ section.settings.link_4 | escape }}</a></li><li><a href="{{ section.settings.link_5_url | default: '/#roast-log' }}">{{ section.settings.link_5 | escape }}</a></li></ul>
+    </div>
+    <div>
+      <h2 class="site-footer__title">{{ section.settings.heading_2 }}</h2>
+      <ul><li><a href="{{ section.settings.link_6_url | default: '/pages/about' }}">{{ section.settings.link_6 | escape }}</a></li><li><a href="{{ section.settings.link_7_url | default: '/pages/about#team' }}">{{ section.settings.link_7 | escape }}</a></li><li><a href="{{ section.settings.link_8_url | default: '/#wholesale' }}">{{ section.settings.link_8 | escape }}</a></li><li><a href="{{ section.settings.link_9_url | default: '/blogs/news' }}">{{ section.settings.link_9 | escape }}</a></li><li><a href="{{ section.settings.link_10_url | default: '/pages/contact' }}">{{ section.settings.link_10 | escape }}</a></li></ul>
+    </div>
+    <div>
+      <h2 class="site-footer__title">{{ section.settings.heading_3 }}</h2>
+      <p>{{ section.settings.text_2 | escape }}<br>{{ section.settings.text_3 | escape }}<br>{{ section.settings.text_4 | escape }}</p>
+    </div>
+  </div>
+  <div class="wrap site-footer__base">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ section.settings.text_5 | escape }}</p>
+    <p>{{ section.settings.text_6 }}</p>
+  </div>
+  {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Brasswick"
+    },
+    {
+      "type": "text",
+      "id": "logo_2",
+      "label": "Logo 2",
+      "default": "Roasting Co."
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Brasswick Roasting Co., home"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Direct-trade specialty coffee, roasted every Monday on a 1962 drum roaster named Mabel, in an old brass foundry on the Tacoma tideflats."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Coffee"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "The four coffees"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Subscription boxes"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /collections/all#boxes"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "Pick by how you brew"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to /collections/all#brew"
+    },
+    {
+      "type": "text",
+      "id": "link_4",
+      "label": "Link 4",
+      "default": "Shipping and gifts"
+    },
+    {
+      "type": "url",
+      "id": "link_4_url",
+      "label": "Link 4: goes to",
+      "info": "Empty goes to /collections/all#faq"
+    },
+    {
+      "type": "text",
+      "id": "link_5",
+      "label": "Link 5",
+      "default": "Roast logs"
+    },
+    {
+      "type": "url",
+      "id": "link_5_url",
+      "label": "Link 5: goes to",
+      "info": "Empty goes to /#roast-log"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Company"
+    },
+    {
+      "type": "text",
+      "id": "link_6",
+      "label": "Link 6",
+      "default": "Our story"
+    },
+    {
+      "type": "url",
+      "id": "link_6_url",
+      "label": "Link 6: goes to",
+      "info": "Empty goes to /pages/about"
+    },
+    {
+      "type": "text",
+      "id": "link_7",
+      "label": "Link 7",
+      "default": "The crew"
+    },
+    {
+      "type": "url",
+      "id": "link_7_url",
+      "label": "Link 7: goes to",
+      "info": "Empty goes to /pages/about#team"
+    },
+    {
+      "type": "text",
+      "id": "link_8",
+      "label": "Link 8",
+      "default": "Wholesale"
+    },
+    {
+      "type": "url",
+      "id": "link_8_url",
+      "label": "Link 8: goes to",
+      "info": "Empty goes to /#wholesale"
+    },
+    {
+      "type": "text",
+      "id": "link_9",
+      "label": "Link 9",
+      "default": "Blog"
+    },
+    {
+      "type": "url",
+      "id": "link_9_url",
+      "label": "Link 9: goes to",
+      "info": "Empty goes to /blogs/news"
+    },
+    {
+      "type": "text",
+      "id": "link_10",
+      "label": "Link 10",
+      "default": "Contact"
+    },
+    {
+      "type": "url",
+      "id": "link_10_url",
+      "label": "Link 10: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Tasting bar"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "1620 Foundry Row"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Tacoma, WA 98421"
+    },
+    {
+      "type": "text",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Saturdays, 9 AM to 2 PM"
+    },
+    {
+      "type": "text",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Brasswick Roasting Co. All rights reserved."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Roasted in Tacoma. Shipped to all fifty states."
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

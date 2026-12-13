@@ -1,0 +1,27 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "settings": {}
+    },
+    "boxes": {
+      "type": "shop-boxes",
+      "settings": {}
+    },
+    "brew": {
+      "type": "shop-brew",
+      "settings": {}
+    },
+    "faq": {
+      "type": "shop-faq",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "boxes",
+    "brew",
+    "faq"
+  ]
+}

@@ -1,0 +1,60 @@
+<section class="cta" aria-labelledby="cta-title">
+    <div class="wrap cta__inner">
+      <h2 id="cta-title">{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      <div class="actions">
+        <a class="btn btn--light btn--lg" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+        <a class="btn btn--outline-light btn--lg" href="{{ section.settings.button_2_url | default: '/collections/all#boxes' }}">{{ section.settings.button_2 | escape }}</a>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Your first bag ships...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your first bag ships Tuesday."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Order by Sunday midnight and it goes into the drum on Monday, rests overnight, and is bagged in time for Tuesday's truck. One bag is plenty to start with."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Pick a coffee"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Start a subscription"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /collections/all#boxes"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Your first bag ships...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

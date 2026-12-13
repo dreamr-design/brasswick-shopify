@@ -1,0 +1,60 @@
+<section class="cta" aria-labelledby="cta-title">
+    <div class="wrap cta__inner">
+      <h2 id="cta-title">{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      <div class="actions">
+        <a class="btn btn--light btn--lg" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+        <a class="btn btn--outline-light btn--lg" href="{{ section.settings.button_2_url | default: '/blogs/news' }}">{{ section.settings.button_2 | escape }}</a>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Rather just taste it?",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Rather just taste it?"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Four coffees are on the bench this month, from $18 a bag. Order by Sunday night and yours is on Tuesday's truck."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Shop the bench"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Read the journal"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /blogs/news"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rather just taste it?",
+      "category": "Contact"
+    }
+  ]
+}
+{% endschema %}

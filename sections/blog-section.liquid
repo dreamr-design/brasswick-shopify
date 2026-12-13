@@ -1,0 +1,49 @@
+{% paginate blog.articles by 6 %}
+<section class="section section--flush" aria-label="Latest posts">
+    <div class="wrap">
+      <div class="post-grid">
+        {% for article in blog.articles %}
+          <article class="post-card">
+            <img class="post-card__img" src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-what-we-paid.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A sack of green coffee from Kenya beside a $5.10 per pound price tag and a sprig of coffee cherries{% endif %}" width="1200" height="720" loading="lazy">
+            <div class="post-card__body">
+              <p class="post-card__tag">{{ section.settings.text }}</p>
+              <h2><a href="{{ article.url }}">{{ article.title | escape }}</a></h2>
+              <p>{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+              <p class="post-meta"><span>Brasswick</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      <nav class="pagination" aria-label="Blog pages">
+        {% if paginate.previous %}<a class="pagination__step" href="{{ paginate.previous.url }}"><span aria-hidden="true">&larr;</span> Newer</a>{% endif %}
+        {% if paginate.next %}<a class="pagination__step pagination__step--older" href="{{ paginate.next.url }}">Older <span aria-hidden="true">&rarr;</span></a>{% endif %}
+      </nav>
+    </div>
+  </section>
+{% endpaginate %}
+
+{% schema %}
+{
+  "name": "Latest posts",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Journal"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "blog"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Latest posts",
+      "category": "The Roast Log Journal"
+    }
+  ]
+}
+{% endschema %}

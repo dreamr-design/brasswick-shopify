@@ -1,0 +1,138 @@
+<section class="section" aria-labelledby="bench-title">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="bench-title">{{ section.settings.heading }}</h2>
+          <p>{{ section.settings.text_2 }}</p>
+        </div>
+        <a class="btn btn--ghost" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+      </div>
+      <ul class="lineup">
+        <li class="coffee coffee--sky">
+          <div class="coffee__shelf"><img src="{{ 'img-products-kiambu-aa.svg' | asset_url }}" alt="" width="480" height="600" loading="lazy"></div>
+          <p class="coffee__origin">{{ section.settings.text_3 }}</p>
+          <h3>{{ section.settings.heading_2 }}</h3>
+          <p class="coffee__notes">Blackcurrant <span aria-hidden="true">/</span> hibiscus <span aria-hidden="true">/</span> demerara</p>
+          <p class="coffee__price">$21 <span>340 g</span></p>
+          <div class="meter" style="--pos: 18%"><span class="meter__label">Roast: light</span><span class="meter__bar" aria-hidden="true"><i></i></span></div>
+        </li>
+        <li class="coffee coffee--lilac">
+          <div class="coffee__shelf"><img src="{{ 'img-products-hambela-wamena.svg' | asset_url }}" alt="" width="480" height="600" loading="lazy"></div>
+          <p class="coffee__origin">{{ section.settings.text_4 }}</p>
+          <h3>{{ section.settings.heading_3 }}</h3>
+          <p class="coffee__notes">Blueberry <span aria-hidden="true">/</span> jasmine <span aria-hidden="true">/</span> cacao nib</p>
+          <p class="coffee__price">$22 <span>340 g</span></p>
+          <div class="meter" style="--pos: 22%"><span class="meter__label">Roast: light</span><span class="meter__bar" aria-hidden="true"><i></i></span></div>
+        </li>
+        <li class="coffee coffee--coral">
+          <div class="coffee__shelf"><img src="{{ 'img-products-finca-la-loma.svg' | asset_url }}" alt="" width="480" height="600" loading="lazy"></div>
+          <p class="coffee__origin">{{ section.settings.text_5 }}</p>
+          <h3>{{ section.settings.heading_4 }}</h3>
+          <p class="coffee__notes">Red apple <span aria-hidden="true">/</span> panela <span aria-hidden="true">/</span> rose</p>
+          <p class="coffee__price">$20 <span>340 g</span></p>
+          <div class="meter" style="--pos: 32%"><span class="meter__label">Roast: light to medium</span><span class="meter__bar" aria-hidden="true"><i></i></span></div>
+        </li>
+        <li class="coffee coffee--sun">
+          <div class="coffee__shelf"><img src="{{ 'img-products-foundry-blend.svg' | asset_url }}" alt="" width="480" height="600" loading="lazy"></div>
+          <p class="coffee__origin">{{ section.settings.text_6 }}</p>
+          <h3>{{ section.settings.heading_5 }}</h3>
+          <p class="coffee__notes">Milk chocolate <span aria-hidden="true">/</span> hazelnut <span aria-hidden="true">/</span> orange peel</p>
+          <p class="coffee__price">$18 <span>340 g</span></p>
+          <div class="meter" style="--pos: 56%"><span class="meter__label">Roast: medium</span><span class="meter__bar" aria-hidden="true"><i></i></span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Four coffees, roasted...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "On the bench this month"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Four coffees, roasted to taste like where they grew."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Three single origins that rotate with the harvest calendar, and one house espresso we never take off the bench. Buy one bag, or let a box bring you a different pair each time."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "See the whole bench"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Kenya / Washed / SL28, SL34"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "<a href=\"/collections/all\">Kiambu AA</a>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Ethiopia / Natural / Heirloom"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "<a href=\"/collections/all\">Hambela Wamena</a>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Colombia / Honey / Pink Bourbon"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "<a href=\"/collections/all\">Finca La Loma</a>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Brazil, Colombia / House espresso"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "<a href=\"/collections/all\">Foundry Blend</a>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Four coffees, roasted...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

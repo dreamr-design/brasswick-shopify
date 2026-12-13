@@ -1,0 +1,85 @@
+<section class="section section--kraft" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 id="how-title">{{ section.settings.heading }}</h2>
+      </div>
+      <ol class="steps">
+        <li><span class="steps__time">Sun, 11:59 PM</span><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_2 }}</p></li>
+        <li><span class="steps__time">Mon, 6:00 AM</span><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+        <li><span class="steps__time">Tue, 2:00 PM</span><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+      </ol>
+      <figure class="window">
+        <figcaption><strong>The freshness window.</strong> Light roasts taste best between day 5 and day 21 off roast. Your bag lands around day 3.</figcaption>
+        <div class="window__track" aria-hidden="true">
+          <span class="window__zone window__zone--rest">Resting</span>
+          <span class="window__zone window__zone--peak">Peak flavor</span>
+          <span class="window__zone window__zone--good">Still good</span>
+          <span class="window__pin">Arrives</span>
+        </div>
+        <div class="window__scale" aria-hidden="true"><span>Day 0</span><span>7</span><span>14</span><span>21</span><span>28</span></div>
+      </figure>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Timed so the bag...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How a subscription works"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Timed so the bag opens at its best."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Choose, skip, or swap"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Pick your coffees and grind in your account. Change anything until Sunday night, no emails needed."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "We roast your batch"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Nadia and the crew roast in twelve-kilo batches and cup every single one before it is bagged."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "It ships, rested and sealed"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Bags leave on Tuesday with a one-way valve, so they keep resting on the truck instead of going stale."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Timed so the bag...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,78 @@
+<section class="section" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 id="timeline-title">{{ section.settings.heading }}</h2>
+      </div>
+      <ol class="timeline">
+        <li><time datetime="2014">2014</time><p>{{ section.settings.text_2 }}</p></li>
+        <li><time datetime="2016">2016</time><p>{{ section.settings.text_3 }}</p></li>
+        <li><time datetime="2018">2018</time><p>{{ section.settings.text_4 }}</p></li>
+        <li><time datetime="2021">2021</time><p>{{ section.settings.text_5 }}</p></li>
+        <li><time datetime="2023">2023</time><p>{{ section.settings.text_6 }}</p></li>
+        <li><time datetime="2026">2026</time><p>{{ section.settings.text_7 }}</p></li>
+      </ol>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Twelve years, one...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Timeline"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Twelve years, one batch at a time."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A one-kilo roaster in Teo's garage. Three Hilltop cafés sign on by the end of the year."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "We move into the old brass foundry and bring Mabel home from a Portland auction."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Our first direct contract, with the Kiambu farmers' cooperative in Kenya. We still buy from them every year."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Home subscriptions launch with 140 subscribers and Ruth packing every box by hand."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Owen builds the wholesale training program. Fifty cafés by the end of the year."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Twelve partner farms, sixty-four cafés, and a Saturday tasting bar in the front of the roastery."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Twelve years, one...",
+      "category": "About the roastery"
+    }
+  ]
+}
+{% endschema %}

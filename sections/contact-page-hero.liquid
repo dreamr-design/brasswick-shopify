@@ -1,0 +1,39 @@
+<section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">{{ section.settings.text }}</p>
+      <h1>{{ section.settings.heading }}</h1>
+      <p class="lead">{{ section.settings.text_2 }}</p>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Write to the...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Write to the roastery. Ruth answers the same day."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A question about an order or a box, a tasting for your café, a gift for someone who drinks it black: send it here. The form lands in the same inbox as our email, and somebody who roasts, packs, or buys the coffee reads it."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Write to the...",
+      "category": "Contact"
+    }
+  ]
+}
+{% endschema %}

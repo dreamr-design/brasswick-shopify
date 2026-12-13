@@ -1,0 +1,27 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "pagehero": {
+      "type": "contact-page-hero",
+      "settings": {}
+    },
+    "write": {
+      "type": "contact-write",
+      "settings": {}
+    },
+    "desks": {
+      "type": "contact-desks",
+      "settings": {}
+    },
+    "cta": {
+      "type": "contact-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "pagehero",
+    "write",
+    "desks",
+    "cta"
+  ]
+}

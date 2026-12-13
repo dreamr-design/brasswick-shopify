@@ -1,0 +1,80 @@
+<section class="section section--rule" aria-labelledby="proof-title">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 id="proof-title">{{ section.settings.heading }}</h2>
+        </div>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote quote--sky">
+          <p>{{ section.settings.text_2 }}</p>
+          <footer><span class="avatar" aria-hidden="true">MD</span><span><b>Marisol Duarte</b> Pair subscriber, Spokane</span></footer>
+        </blockquote>
+        <blockquote class="quote quote--sun">
+          <p>{{ section.settings.text_3 }}</p>
+          <footer><span class="avatar" aria-hidden="true">DA</span><span><b>Dev Aranda</b> Owner, Low Water Café, Olympia</span></footer>
+        </blockquote>
+        <blockquote class="quote quote--lilac">
+          <p>{{ section.settings.text_4 }}</p>
+          <footer><span class="avatar" aria-hidden="true">HK</span><span><b>Hannah Kowalczyk</b> Bench subscriber, Brooklyn</span></footer>
+        </blockquote>
+      </div>
+      <div class="poured">
+        <p class="poured__title">{{ section.settings.text_5 }}</p>
+        <ul>
+          <li>Low Water Café</li><li>Tidewater Bakery</li><li>Northsound Books</li><li>Cedar and Salt</li><li>Harbor Line Hotel</li><li>Parlor Nine</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "4.9 out of 5, across...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "From the people drinking it"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "4.9 out of 5, across 2,140 subscriber reviews."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "I have had the Pair for two years and never once run out, which says more about their Tuesday packing than about my planning."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "They came to our bar on a Tuesday, pulled forty shots with my staff, and taped a recipe card to the grinder. Our espresso has never been this consistent."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "The label tells me the day it was roasted and the farm that grew it. The coffee tells me the rest."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Poured at"
+    }
+  ],
+  "presets": [
+    {
+      "name": "4.9 out of 5, across...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

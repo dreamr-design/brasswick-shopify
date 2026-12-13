@@ -1,0 +1,95 @@
+<section class="section" id="brew" aria-labelledby="brew-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 id="brew-title">{{ section.settings.heading }}</h2>
+        <p>{{ section.settings.text_2 }}</p>
+      </div>
+      <ol class="counter">
+        <li><img src="{{ 'img-brew-pour-over.svg' | asset_url }}" alt="A red kettle pouring into a glass dripper on a scale" width="400" height="400" loading="lazy"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_3 }}</p></li>
+        <li><img src="{{ 'img-brew-french-press.svg' | asset_url }}" alt="A French press with a cherry red handle" width="400" height="400" loading="lazy"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_4 }}</p></li>
+        <li><img src="{{ 'img-brew-espresso.svg' | asset_url }}" alt="A brass portafilter pulling a double shot into a cup on a scale" width="400" height="400" loading="lazy"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_5 }}</p></li>
+        <li><img src="{{ 'img-brew-hand-mill.svg' | asset_url }}" alt="A cherry red hand mill with beans in the hopper" width="400" height="400" loading="lazy"><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_6 }}</p></li>
+      </ol>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Start with what is on...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Not sure which?"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Start with what is on your counter."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Priya keeps this list taped to the tasting bar. It is right about nine times out of ten."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "A pour-over"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "<b>Kiambu AA, medium grind.</b> Long and slow keeps the blackcurrant in front."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "A French press"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "<b>Finca La Loma, coarse grind.</b> The honey process gives you body without the mud."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "An espresso machine"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "<b>Foundry Blend, fine grind.</b> Run it longer than you think, about 1 to 2.2."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Your own grinder"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "<b>Hambela Wamena, whole bean.</b> The jasmine goes first, so grind it right before the water."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Start with what is on...",
+      "category": "Shop coffee and subscriptions"
+    }
+  ]
+}
+{% endschema %}

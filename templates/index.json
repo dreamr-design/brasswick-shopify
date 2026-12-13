@@ -1,0 +1,42 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "hero": {
+      "type": "home-hero",
+      "settings": {}
+    },
+    "bench": {
+      "type": "home-bench",
+      "settings": {}
+    },
+    "how": {
+      "type": "home-how",
+      "settings": {}
+    },
+    "roastlog": {
+      "type": "home-roast-log",
+      "settings": {}
+    },
+    "wholesale": {
+      "type": "home-wholesale",
+      "settings": {}
+    },
+    "proof": {
+      "type": "home-proof",
+      "settings": {}
+    },
+    "cta": {
+      "type": "home-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "bench",
+    "how",
+    "roastlog",
+    "wholesale",
+    "proof",
+    "cta"
+  ]
+}

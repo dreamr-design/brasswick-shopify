@@ -1,0 +1,55 @@
+<section class="section section--flush" aria-labelledby="story-title">
+    <div class="wrap">
+      <h2 id="story-title" class="story-title">{{ section.settings.heading }}</h2>
+      <div class="prose">
+        <p>{{ section.settings.text }}</p>
+        <p>{{ section.settings.text_2 }}</p>
+        <p>{{ section.settings.text_3 }}</p>
+        <p>{{ section.settings.text_4 }}</p>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "From a garage in...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "From a garage in Hilltop to a foundry on the water."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Nadia Okafor was a food chemist who could not stop taking notes on her morning coffee. Teo Marchetti had spent six years buying green coffee in Huila, Colombia, and came home knowing exactly which farms he wanted to work with, and no roaster willing to pay what they asked. In 2014 they split the cost of a one-kilo roaster and put it in Teo's garage."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The first year was mostly smoke, but by the end of it three cafés in Tacoma's Hilltop neighborhood were pouring their coffee. In the second, the garage stopped being big enough. In 2016 they leased the back bay of the old Pacific Brass and Bell foundry on the tideflats, and bought a rusted 1962 drum roaster at an estate auction in Portland for less than the price of the truck that moved it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "They named her Mabel, spent a winter rebuilding her, and have roasted every bag on her since. She is slow to heat and impossible to rush, which turns out to be the right temperament for light roasting."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Today Brasswick buys from twelve farms in six countries, most of them for five harvests or more, and publishes what it paid for every lot. Subscriptions started in 2021. Wholesale grew one café at a time, mostly because owners told other owners."
+    }
+  ],
+  "presets": [
+    {
+      "name": "From a garage in...",
+      "category": "About the roastery"
+    }
+  ]
+}
+{% endschema %}

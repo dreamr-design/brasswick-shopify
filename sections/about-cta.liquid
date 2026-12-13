@@ -1,0 +1,60 @@
+<section class="cta" aria-labelledby="cta-title">
+    <div class="wrap cta__inner">
+      <h2 id="cta-title">{{ section.settings.heading }}</h2>
+      <p>{{ section.settings.text }}</p>
+      <div class="actions">
+        <a class="btn btn--light btn--lg" href="{{ section.settings.button_url | default: '/collections/all' }}">{{ section.settings.button | escape }}</a>
+        <a class="btn btn--outline-light btn--lg" href="{{ section.settings.button_2_url | default: '/#wholesale' }}">{{ section.settings.button_2 | escape }}</a>
+      </div>
+    </div>
+  </section>
+
+{% schema %}
+{
+  "name": "Come taste with us.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Come taste with us."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "The tasting bar at 1620 Foundry Row is open Saturdays from 9 to 2. Or let the coffee come to you on Tuesday."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Shop the bench"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /collections/all"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Wholesale for cafés"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /#wholesale"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Come taste with us.",
+      "category": "About the roastery"
+    }
+  ]
+}
+{% endschema %}

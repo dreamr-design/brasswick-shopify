@@ -1,0 +1,111 @@
+<a class="skip" href="{{ section.settings.link_url | default: '#main' }}">{{ section.settings.link | escape }}</a>
+<p class="announce"><span>{{ section.settings.text | escape }}</span><span class="announce__sep" aria-hidden="true">/</span><span>{{ section.settings.text_2 | escape }}</span></p>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="{{ routes.root_url }}" aria-label="{{ section.settings.logo_spoken_name | escape }}">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(-35 20 20)"><ellipse cx="20" cy="20" rx="8" ry="11.5" fill="currentColor"/><path class="brand__crease" d="M20 8.8c-3.2 4-3.2 7.2 0 11.2s3.2 7.2 0 11.2" fill="none" stroke-width="2" stroke-linecap="round"/></g></svg>
+      <span class="brand__word">{{ section.settings.logo | escape }}<small>{{ section.settings.logo_2 | escape }}</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle__bars" aria-hidden="true"></span><span class="nav-toggle__label">{{ section.settings.text_3 | escape }}</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        {% if section.settings.menu.links.size > 0 %}{% for link in section.settings.menu.links %}<li><a href="{{ link.url }}"{% if link.active %} aria-current="page"{% endif %}>{{ link.title | escape }}</a></li>{% endfor %}{% else %}<li><a href="{{ routes.all_products_collection_url }}"{% if template.name == 'collection' %} aria-current="page"{% endif %}>Shop</a></li>
+        <li><a href="{{ routes.all_products_collection_url }}#boxes">Subscriptions</a></li>
+        <li><a href="{{ routes.root_url }}#wholesale">Wholesale</a></li>
+        <li><a href="/pages/about"{% if template == 'page.about' %} aria-current="page"{% endif %}>About</a></li>
+        <li><a href="/blogs/news"{% if template.name == 'blog' %} aria-current="page"{% endif %}>Blog</a></li>
+        <li><a href="/pages/contact"{% if template == 'page.contact' %} aria-current="page"{% endif %}>Contact</a></li>{% endif %}<li class="shop-links">{% if shop.customer_accounts_enabled %}<a href="{{ routes.account_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span class="shop-hidden">{{ 'shop.header.account' | t }}</span></a>{% endif %}</li>
+      </ul>
+    </nav>
+    <a class="pouch" href="{{ routes.cart_url }}"{% if template.name == 'cart' %} aria-current="page"{% endif %}>
+      <span class="pouch__word">{{ section.settings.text_4 | escape }}</span>
+      <span class="pouch__art">{{ cart.item_count }}</span>
+      <span class="sr-only">{{ section.settings.text_5 | escape }}</span>
+    </a>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "Skip to content"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to #main"
+    },
+    {
+      "type": "text",
+      "id": "text",
+      "label": "Text",
+      "default": "Roasted Monday, shipped Tuesday"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Free shipping on every subscription"
+    },
+    {
+      "type": "text",
+      "id": "logo",
+      "label": "Logo",
+      "default": "Brasswick"
+    },
+    {
+      "type": "text",
+      "id": "logo_2",
+      "label": "Logo 2",
+      "default": "Roasting Co."
+    },
+    {
+      "type": "text",
+      "id": "logo_spoken_name",
+      "label": "Logo spoken name",
+      "default": "Brasswick Roasting Co., home"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Menu"
+    },
+    {
+      "type": "text",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Your bag"
+    },
+    {
+      "type": "text",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "items"
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "header"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Header"
+    }
+  ]
+}
+{% endschema %}
